@@ -1,0 +1,15 @@
+
+ALTER TABLE SalesOrderItems
+ADD ItemCode NVARCHAR(50);
+
+ALTER TABLE SalesOrderItems
+ADD ItemName NVARCHAR(150);
+
+ALTER TABLE SalesOrderItems
+ADD UOM NVARCHAR(30);
+
+ALTER TABLE SalesOrderItems
+ADD Amount DECIMAL(18,2);
+
+ALTER TABLE SalesOrderItems
+ADD Total DECIMAL(18,2);
